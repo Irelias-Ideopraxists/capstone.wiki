@@ -1,0 +1,9 @@
+Why are all these technologies simply listed as an Other category, you may ask? 
+
+Well, we wanted to use Rekognition, and from there we realized we needed to use S3 buckets to store the image files we scan/upload of customers. Within Rekognition, we create Collections of face images, where individual face collections are made through the indexFaces operations. Each respective "subcollection" is grouped together by a vector of facial features. And each person (unless something drastically happens to your face) on average contains around the same vector of facial features. We are able to use Rekognition to trigger a Lambda function upon S3 bucket image upload, which would compare the newly uploaded image to all faces in our Collection, in search of a match.
+
+Dynamo is AWS's database we use in order to store Customer information such as Name, Phone Number, and Collection ARN (aka Amazon's link to the person's Collection of their face). Business also have their own database for basic information. Lastly, we have a Visits database that acts sort of our "master database" which tracks every time a Customer gets their face scanned. Each entry would have the customer's name, phone number, temperature, S3 ARN (aws image link), and date of temperature scan. 
+
+Lastly, we use AWS Cognito to handle our Business and Customer authentications for use profiles. If a customer previously wasn't on our ecosystem and later does, we can connect that customer by Phone Number and sync their visits to their personal profile. 
+
+Together, we use these AWS services in order to properly use the Rekognition technology we aim to leverage. 
