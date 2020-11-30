@@ -1,1 +1,1 @@
-Welcome to the capstone wiki!
+## Please navigate to any of our pages on the right to see how these technologies are used within on application. 
