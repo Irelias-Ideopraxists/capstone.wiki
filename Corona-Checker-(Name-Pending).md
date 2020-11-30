@@ -6,4 +6,3 @@ As a customer, you should have a heat map of businesses on the ecosystem and the
 
 Our application seeks to serve the environment change that the national pandemic has caused by using AWS Services (Cognito, Lambda, S3, Dynamo, Rekognition, & Amplify), along side with React Native, and ViroReact for Augmented Reality rendering. 
 
-## Please navigate to any of our pages on the right to see how these technologies are used within on application. 
